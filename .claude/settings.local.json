@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000/proyecto/nyx)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const pkg = require\\('./node_modules/animejs/package.json'\\); console.log\\(pkg.version, pkg.main, pkg.module, Object.keys\\(pkg.exports || {}\\).slice\\(0,5\\)\\)\")",
+      "Bash(node -e \"const pkg = require\\('./node_modules/animejs/package.json'\\); console.log\\('animejs version:', pkg.version\\)\")"
+    ]
+  }
+}

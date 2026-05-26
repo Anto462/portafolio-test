@@ -1,0 +1,162 @@
+{
+  "profile": {
+    "name": "Anto462",
+    "tagline": "Desarrollo para devolverle a las personas su recurso mas valioso, el tiempo.",
+    "avatar": "/assets/profile/avatar.webp",
+    "heroVideo": "",
+    "bio": "Let us prepare our minds as if we'd come to the very end of life. Let us postpone nothing.",
+    "bioAuthor": "Seneca",
+    "socialLinks": {
+      "email": "anto462@email.com",
+      "github": "https://github.com/anto462",
+      "linkedin": "https://linkedin.com/in/anto462"
+    }
+  },
+
+  "skills": [
+    { "name": "Python",  "level": 90, "icon": "python" },
+    { "name": "React",   "level": 75, "icon": "react" },
+    { "name": "Node.js", "level": 70, "icon": "nodejs" },
+    { "name": "CSS/UI",  "level": 85, "icon": "css" },
+    { "name": "Git",     "level": 80, "icon": "git" },
+    { "name": "Linux",   "level": 65, "icon": "linux" },
+    { "name": "Docker",  "level": 60, "icon": "docker" },
+    { "name": "SQL",     "level": 70, "icon": "sql" }
+  ],
+
+  "certificates": [
+    {
+      "title": "AWS Cloud Practitioner",
+      "subtitle": "Amazon Web Services",
+      "icon": "cloud",
+      "date": "2025-03",
+      "verifyUrl": ""
+    },
+    {
+      "title": "React Advanced",
+      "subtitle": "Meta Developer",
+      "icon": "react",
+      "date": "2025-01",
+      "verifyUrl": ""
+    },
+    {
+      "title": "Python Professional",
+      "subtitle": "PCAP Certified",
+      "icon": "python",
+      "date": "2024-11",
+      "verifyUrl": ""
+    },
+    {
+      "title": "Cybersecurity Fundamentals",
+      "subtitle": "CompTIA",
+      "icon": "shield",
+      "date": "2024-08",
+      "verifyUrl": ""
+    }
+  ],
+
+  "objectives": [
+    {
+      "title": "Kubernetes Certification",
+      "subtitle": "CKAD · En progreso",
+      "icon": "target",
+      "status": "in-progress"
+    },
+    {
+      "title": "Machine Learning Specialty",
+      "subtitle": "AWS · Planificado",
+      "icon": "brain",
+      "status": "planned"
+    },
+    {
+      "title": "Full Stack Advanced",
+      "subtitle": "Meta · Planificado",
+      "icon": "rocket",
+      "status": "planned"
+    },
+    {
+      "title": "System Design Expert",
+      "subtitle": "Estudio independiente",
+      "icon": "compass",
+      "status": "planned"
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "ceh",
+      "title": "Cloud Emu Hub",
+      "subtitle": "Hub for cloud administration of save files",
+      "description": "Desktop app que utiliza Pywebview para mostrar un HUB personalizable que maneje de forma sencilla tus archivos de salvado de distintos emuladores. Estos pueden ser respaldados en la nube utilizando el API de Google drive. El programa te avisa de la sincronizacion de tus archivos y te permite tanto administrar los salvados como los emuladores disponibles para su respaldo de una forma sencilla.",
+      "tags": ["Python", "Pywebview", "Javascript", "Google API", "Cloud management", "Docker"],
+      "features": [
+        "Uso del API de Google Drive",
+        "Dashboard con datos del status de los archivos guarados",
+        "API documentada y respaldada por Google",
+        "Capacidad de configurar y personalizar tu HUB",
+        "Alertas y recordatorios",
+        "Ejecutable de forma sencilla en windows 10/11 usando sus herramientas default"
+      ],
+      "images": [
+        "/assets/projects/ceh/Main - online.png",
+        "/assets/projects/ceh/DS show games.png",
+        "/assets/projects/ceh/add emu.png",
+        "/assets/projects/ceh/alarm.png"
+      ],
+      "link": "https://github.com/Anto462/Emulation-Cloud-Saves",
+      "liveUrl": "",
+      "year": "2026",
+      "status": "Completado"
+    },
+    {
+      "id": "tartarus",
+      "title": "Tartarus CLI",
+      "subtitle": "DevOps Automation Tool",
+      "description": "Herramienta de línea de comandos para automatización de tareas DevOps. Simplifica la gestión de contenedores Docker, orquestación de deployments, monitoreo de servicios y generación de reportes. Incluye un sistema de plugins extensible y configuración via YAML.",
+      "tags": ["Python", "Docker", "CLI", "Click", "Rich", "YAML"],
+      "features": [
+        "Gestión de contenedores Docker simplificada",
+        "Sistema de plugins extensible",
+        "Configuración declarativa via YAML",
+        "Output formateado con colores y tablas",
+        "Monitoreo de salud de servicios",
+        "Generación de reportes automatizados"
+      ],
+      "images": [
+        "/assets/projects/tartarus/screenshot-1.webp",
+        "/assets/projects/tartarus/screenshot-2.webp",
+        "/assets/projects/tartarus/screenshot-3.webp",
+        "/assets/projects/tartarus/screenshot-4.webp"
+      ],
+      "link": "https://github.com/anto462/tartarus-cli",
+      "liveUrl": "",
+      "year": "2025",
+      "status": "En desarrollo"
+    },
+    {
+      "id": "velvet",
+      "title": "Velvet Room API",
+      "subtitle": "RESTful API Service",
+      "description": "API RESTful de alto rendimiento con documentación OpenAPI completa, rate limiting inteligente, caché multi-capa con Redis, y tests automatizados con 95% de cobertura. Diseñada para escalar horizontalmente y manejar miles de requests por segundo.",
+      "tags": ["FastAPI", "Redis", "Testing", "PostgreSQL", "Celery", "Prometheus"],
+      "features": [
+        "Rate limiting adaptativo por endpoint",
+        "Caché multi-capa: memoria + Redis",
+        "Tests unitarios e integración (95% cobertura)",
+        "Documentación OpenAPI auto-generada",
+        "Tareas async con Celery + RabbitMQ",
+        "Métricas y observabilidad con Prometheus"
+      ],
+      "images": [
+        "/assets/projects/velvet/screenshot-1.webp",
+        "/assets/projects/velvet/screenshot-2.webp",
+        "/assets/projects/velvet/screenshot-3.webp",
+        "/assets/projects/velvet/screenshot-4.webp"
+      ],
+      "link": "https://github.com/anto462/velvet-room-api",
+      "liveUrl": "",
+      "year": "2024",
+      "status": "Completado"
+    }
+  ]
+}
